@@ -1,0 +1,746 @@
+Request method:	POST
+Request URI:	https://simple-grocery-store-api.click/api-clients
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "clientName": "Tester1",
+    "clientEmail": "testUser221138799@example.com"
+}
+HTTP/1.1 201 Created
+Content-Type: application/json
+Content-Length: 82
+Connection: keep-alive
+Date: Mon, 25 Aug 2025 19:11:44 GMT
+X-Amzn-Trace-Id: Root=1-68acb570-5518e4bb0319020a0d195a0c;Parent=04edf7a3fdf9026c;Sampled=0;Lineage=1:9dbbed17:0
+x-amzn-RequestId: 8331c756-70d3-4664-bd9d-ee1768a8de7c
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Headers: Content-Type,X-Amz-Date,Authorization,X-Api-Key
+x-amz-apigw-id: P4FJqE3zoAMEQLQ=
+Access-Control-Allow-Methods: GET,POST,PUT,PATCH,DELETE,OPTIONS
+X-Cache: Miss from cloudfront
+Via: 1.1 1a62e487eb27914b472ad88c43cc8c50.cloudfront.net (CloudFront)
+X-Amz-Cf-Pop: CAI50-P2
+X-Amz-Cf-Id: KSOuKMJzxjU7-mnyrvNKzNXUnDgLz71TAZeeZ4aGIMBe4EYUaWvLeg==
+
+{
+    "accessToken": "1955931a765f3997e7936a77c064dfd50cb3e1ec9016efb01ef2d608e5950505"
+}
+Request method:	POST
+Request URI:	https://simple-grocery-store-api.click/carts
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+HTTP/1.1 201 Created
+Content-Type: application/json
+Content-Length: 49
+Connection: keep-alive
+Date: Mon, 25 Aug 2025 19:11:46 GMT
+X-Amzn-Trace-Id: Root=1-68acb572-039c99293400add9193629ca;Parent=203be37fbdef2caf;Sampled=0;Lineage=1:9dbbed17:0
+x-amzn-RequestId: 1a1ac372-2edb-4ee8-8b4c-df2376f90f65
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Headers: Content-Type,X-Amz-Date,Authorization,X-Api-Key
+x-amz-apigw-id: P4FKAHoyoAMEvFw=
+Access-Control-Allow-Methods: GET,POST,PUT,PATCH,DELETE,OPTIONS
+X-Cache: Miss from cloudfront
+Via: 1.1 0ce352e88894657a02c847ddecf6523a.cloudfront.net (CloudFront)
+X-Amz-Cf-Pop: CAI50-P2
+X-Amz-Cf-Id: 75p_92DLVT7WEXNL8QTqjU-28mFC9-7wlqv2AxVIfzmKKiPyz_sMMQ==
+
+{
+    "created": true,
+    "cartId": "AnEivwVCjcBljjDsjhMOV"
+}
+Request method:	POST
+Request URI:	https://simple-grocery-store-api.click/carts
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+HTTP/1.1 201 Created
+Content-Type: application/json
+Content-Length: 49
+Connection: keep-alive
+Date: Mon, 25 Aug 2025 19:11:47 GMT
+X-Amzn-Trace-Id: Root=1-68acb573-02c8f637040f46bc06c71141;Parent=288fc0cd89c5db7c;Sampled=0;Lineage=1:9dbbed17:0
+x-amzn-RequestId: 58a52cb5-7878-498b-955c-5420d6522daa
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Headers: Content-Type,X-Amz-Date,Authorization,X-Api-Key
+x-amz-apigw-id: P4FKDHC_IAMEhRQ=
+Access-Control-Allow-Methods: GET,POST,PUT,PATCH,DELETE,OPTIONS
+X-Cache: Miss from cloudfront
+Via: 1.1 d0e73200a5f06b721aad34392afd7354.cloudfront.net (CloudFront)
+X-Amz-Cf-Pop: CAI50-P2
+X-Amz-Cf-Id: ujfKSH-CNSBRFjtFAb-p2WlHE7WD7t6z9g5u7Q9ZcOBTnCk3_wWiog==
+
+{
+    "created": true,
+    "cartId": "OsZ8m6GvBNpljAN7kzeiZ"
+}
+Request method:	POST
+Request URI:	https://simple-grocery-store-api.click/carts/OsZ8m6GvBNpljAN7kzeiZ/items
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	cartId=OsZ8m6GvBNpljAN7kzeiZ
+Headers:		Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "productId": 1225
+}
+HTTP/1.1 201 Created
+Content-Type: application/json
+Content-Length: 35
+Connection: keep-alive
+Date: Mon, 25 Aug 2025 19:11:47 GMT
+X-Amzn-Trace-Id: Root=1-68acb573-353efe8a0d430de03033eb11;Parent=1e7a61151bce30da;Sampled=0;Lineage=1:9dbbed17:0
+x-amzn-RequestId: c8241636-705f-4fe2-a66b-24ed6f328999
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Headers: Content-Type,X-Amz-Date,Authorization,X-Api-Key
+x-amz-apigw-id: P4FKKGnmoAMEk6g=
+Access-Control-Allow-Methods: GET,POST,PUT,PATCH,DELETE,OPTIONS
+X-Cache: Miss from cloudfront
+Via: 1.1 28c74e0183340db7d3a9923b07fac60a.cloudfront.net (CloudFront)
+X-Amz-Cf-Pop: CAI50-P2
+X-Amz-Cf-Id: nctXWW9KS6SVx9nApyVL2_de-VJzMsOjtJjTHrfM55WcRpVaPEa3Vg==
+
+{
+    "created": true,
+    "itemId": 225779015
+}
+Request method:	GET
+Request URI:	https://simple-grocery-store-api.click/carts/OsZ8m6GvBNpljAN7kzeiZ
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	cartId=OsZ8m6GvBNpljAN7kzeiZ
+Headers:		Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+HTTP/1.1 200 OK
+Content-Type: application/json
+Content-Length: 95
+Connection: keep-alive
+Date: Mon, 25 Aug 2025 19:11:48 GMT
+X-Amzn-Trace-Id: Root=1-68acb574-268ab9c82dbae87110bb5367;Parent=56f94e4ff804a34b;Sampled=0;Lineage=1:9dbbed17:0
+x-amzn-RequestId: 1c148ba8-7ace-458a-a783-680df0e29a5a
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Headers: Content-Type,X-Amz-Date,Authorization,X-Api-Key
+x-amz-apigw-id: P4FKNGQtIAMEtAQ=
+Access-Control-Allow-Methods: GET,POST,PUT,PATCH,DELETE,OPTIONS
+X-Cache: Miss from cloudfront
+Via: 1.1 30c1f354e4b16ba33e933e69d08e329e.cloudfront.net (CloudFront)
+X-Amz-Cf-Pop: CAI50-P2
+X-Amz-Cf-Id: -QoUyJQjeadRy4N2FCrn5XYKdN9Y-dVvAwwZwVCJAOVby_s4i1nZiQ==
+
+{
+    "items": [
+        {
+            "productId": 1225,
+            "id": 225779015,
+            "quantity": 1
+        }
+    ],
+    "created": "2025-08-25T19:11:47.188Z"
+}
+Request method:	GET
+Request URI:	https://simple-grocery-store-api.click/carts/OsZ8m6GvBNpljAN7kzeiZ
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	cartId=OsZ8m6GvBNpljAN7kzeiZ
+Headers:		Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+HTTP/1.1 200 OK
+Content-Type: application/json
+Content-Length: 95
+Connection: keep-alive
+Date: Mon, 25 Aug 2025 19:11:48 GMT
+X-Amzn-Trace-Id: Root=1-68acb574-4dc35de95e54df0265b5bfee;Parent=299cb4994edbf76d;Sampled=0;Lineage=1:9dbbed17:0
+x-amzn-RequestId: 0009738e-8dc8-48aa-bee1-a0244d3495f4
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Headers: Content-Type,X-Amz-Date,Authorization,X-Api-Key
+x-amz-apigw-id: P4FKTH39oAMEcDQ=
+Access-Control-Allow-Methods: GET,POST,PUT,PATCH,DELETE,OPTIONS
+X-Cache: Miss from cloudfront
+Via: 1.1 abd7398062d48f7afbc9e3f9591aba7c.cloudfront.net (CloudFront)
+X-Amz-Cf-Pop: CAI50-P2
+X-Amz-Cf-Id: Xj_vQP84fJzjwaJ4EOlRoR8TCTVbNVS9xURvpyCdifK5pVKCq74yXQ==
+
+{
+    "items": [
+        {
+            "productId": 1225,
+            "id": 225779015,
+            "quantity": 1
+        }
+    ],
+    "created": "2025-08-25T19:11:47.188Z"
+}
+Request method:	PATCH
+Request URI:	https://simple-grocery-store-api.click/carts/OsZ8m6GvBNpljAN7kzeiZ/items/225779015
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	cartId=OsZ8m6GvBNpljAN7kzeiZ
+				itemId=225779015
+Headers:		Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "productId": 1225,
+    "id": 225779015,
+    "quantity": 9
+}
+HTTP/1.1 204 No Content
+Content-Type: application/json
+Content-Length: 0
+Connection: keep-alive
+Date: Mon, 25 Aug 2025 19:11:49 GMT
+X-Amzn-Trace-Id: Root=1-68acb575-53f8c2cc1973e2590da90fa6;Parent=1d492288dc2d62b8;Sampled=0;Lineage=1:9dbbed17:0
+x-amzn-RequestId: 364cb641-e84b-4a5d-a371-25456dc0ab9b
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Headers: Content-Type,X-Amz-Date,Authorization,X-Api-Key
+x-amz-apigw-id: P4FKZFHxoAMEatQ=
+Access-Control-Allow-Methods: GET,POST,PUT,PATCH,DELETE,OPTIONS
+X-Cache: Miss from cloudfront
+Via: 1.1 7568fa7456c37a7a9c96bde27c073486.cloudfront.net (CloudFront)
+X-Amz-Cf-Pop: CAI50-P2
+X-Amz-Cf-Id: E1L1IWmzayppdMJ1tjgmwQWpuDFqXruCICin61OLXmav6rBl595Z2w==
+Request method:	PUT
+Request URI:	https://simple-grocery-store-api.click/carts/OsZ8m6GvBNpljAN7kzeiZ/items/225779015
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	cartId=OsZ8m6GvBNpljAN7kzeiZ
+				itemId=225779015
+Headers:		Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "productId": 1709,
+    "quantity": "5"
+}
+HTTP/1.1 204 No Content
+Content-Type: application/json
+Content-Length: 0
+Connection: keep-alive
+Date: Mon, 25 Aug 2025 19:11:49 GMT
+X-Amzn-Trace-Id: Root=1-68acb575-0cf9e92d575bcdbe4e069ddb;Parent=0e1e5dbd6eb023cb;Sampled=0;Lineage=1:9dbbed17:0
+x-amzn-RequestId: 34712edd-2463-4cc0-b565-9f110a3fc49d
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Headers: Content-Type,X-Amz-Date,Authorization,X-Api-Key
+x-amz-apigw-id: P4FKeHZMIAMEa-w=
+Access-Control-Allow-Methods: GET,POST,PUT,PATCH,DELETE,OPTIONS
+X-Cache: Miss from cloudfront
+Via: 1.1 537dc9869727d45a74bc401c0a39ce20.cloudfront.net (CloudFront)
+X-Amz-Cf-Pop: CAI50-P2
+X-Amz-Cf-Id: UXcAQF18K24Jin1KEKSzSrxaMd4gGp_-QdVDGXKNxoKdp4OV5Felxw==
+Request method:	DELETE
+Request URI:	https://simple-grocery-store-api.click/carts/OsZ8m6GvBNpljAN7kzeiZ/items/225779015
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	cartId=OsZ8m6GvBNpljAN7kzeiZ
+				itemId=225779015
+Headers:		Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "productId": 1709,
+    "quantity": "5"
+}
+HTTP/1.1 204 No Content
+Content-Type: application/json
+Content-Length: 0
+Connection: keep-alive
+Date: Mon, 25 Aug 2025 19:11:50 GMT
+X-Amzn-Trace-Id: Root=1-68acb576-76ecb27a5037e91537aa3b07;Parent=3fc4fb69ab947d37;Sampled=0;Lineage=1:9dbbed17:0
+x-amzn-RequestId: 8d398a84-d116-40cb-9bf1-c1da91cc9d0d
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Headers: Content-Type,X-Amz-Date,Authorization,X-Api-Key
+x-amz-apigw-id: P4FKhGLZoAMEvwg=
+Access-Control-Allow-Methods: GET,POST,PUT,PATCH,DELETE,OPTIONS
+X-Cache: Miss from cloudfront
+Via: 1.1 7157b70f00ea8d9de4f69b25ca3a20f0.cloudfront.net (CloudFront)
+X-Amz-Cf-Pop: CAI50-P2
+X-Amz-Cf-Id: zenoxRKaCjRS8Qst5zRgKYNQ39Xa0MR6dlAHi1fiaXma7zKCN05RMg==
+Request method:	POST
+Request URI:	https://simple-grocery-store-api.click/carts/OsZ8m6GvBNpljAN7kzeiZ/items
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	cartId=OsZ8m6GvBNpljAN7kzeiZ
+Headers:		Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "productId": 1225
+}
+HTTP/1.1 201 Created
+Content-Type: application/json
+Content-Length: 35
+Connection: keep-alive
+Date: Mon, 25 Aug 2025 19:11:50 GMT
+X-Amzn-Trace-Id: Root=1-68acb576-47382f425d8844cc6525c755;Parent=349c080cd0eab9ac;Sampled=0;Lineage=1:9dbbed17:0
+x-amzn-RequestId: 8a646be8-5064-4dca-97a2-3924f8b8c032
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Headers: Content-Type,X-Amz-Date,Authorization,X-Api-Key
+x-amz-apigw-id: P4FKkHSxIAMEeMg=
+Access-Control-Allow-Methods: GET,POST,PUT,PATCH,DELETE,OPTIONS
+X-Cache: Miss from cloudfront
+Via: 1.1 a2e2e745b4546b1ceb9856cf0a838c82.cloudfront.net (CloudFront)
+X-Amz-Cf-Pop: CAI50-P2
+X-Amz-Cf-Id: 00PisYi-t8GXJcCjjF7-uCq0CkE9eMll6t5BJHbwtaC5bkH4XFbC_A==
+
+{
+    "created": true,
+    "itemId": 630776248
+}
+Request method:	POST
+Request URI:	https://simple-grocery-store-api.click/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=1955931a765f3997e7936a77c064dfd50cb3e1ec9016efb01ef2d608e5950505
+				Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "cartId": "OsZ8m6GvBNpljAN7kzeiZ",
+    "customerName": "Tester_01",
+    "comment": "this is my comment"
+}
+HTTP/1.1 201 Created
+Content-Type: application/json
+Content-Length: 50
+Connection: keep-alive
+Date: Mon, 25 Aug 2025 19:11:51 GMT
+X-Amzn-Trace-Id: Root=1-68acb577-757d538d2e11a98c6f2bc8cc;Parent=7aa7680a27b20ba8;Sampled=0;Lineage=1:9dbbed17:0
+x-amzn-RequestId: dbbcd283-4b99-43c9-bc5d-e12a202f0c8a
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Headers: Content-Type,X-Amz-Date,Authorization,X-Api-Key
+x-amz-apigw-id: P4FKqHW3IAMEvJw=
+Access-Control-Allow-Methods: GET,POST,PUT,PATCH,DELETE,OPTIONS
+X-Cache: Miss from cloudfront
+Via: 1.1 d7a8a04dfdd90fed989bc487559d9d46.cloudfront.net (CloudFront)
+X-Amz-Cf-Pop: CAI50-P2
+X-Amz-Cf-Id: Q1ZrIExKCh04-Es8IKi3MxXVw7O0RPqanB0wN3Gztt0hdXqAdFutfA==
+
+{
+    "created": true,
+    "orderId": "-Zba5JxOe0J82GxfuHLBb"
+}
+Request method:	GET
+Request URI:	https://simple-grocery-store-api.click/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=1955931a765f3997e7936a77c064dfd50cb3e1ec9016efb01ef2d608e5950505
+				Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+HTTP/1.1 200 OK
+Content-Type: application/json
+Content-Length: 184
+Connection: keep-alive
+Date: Mon, 25 Aug 2025 19:11:51 GMT
+X-Amzn-Trace-Id: Root=1-68acb577-35398ed76a34ec7f66fbb423;Parent=4219eaa36a4dfae2;Sampled=0;Lineage=1:9dbbed17:0
+x-amzn-RequestId: 72034ec4-2c06-42a0-ad42-a537903f4777
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Headers: Content-Type,X-Amz-Date,Authorization,X-Api-Key
+x-amz-apigw-id: P4FKtGvBIAMEX1Q=
+Access-Control-Allow-Methods: GET,POST,PUT,PATCH,DELETE,OPTIONS
+X-Cache: Miss from cloudfront
+Via: 1.1 6d745673107132f525d130c397f78684.cloudfront.net (CloudFront)
+X-Amz-Cf-Pop: CAI50-P2
+X-Amz-Cf-Id: svx8CQnqR-oQY3LBRV8LXiVNtWH37XwRJl9JVDUiYnolCPoqX84MXQ==
+
+[
+    {
+        "id": "-Zba5JxOe0J82GxfuHLBb",
+        "items": [
+            {
+                "productId": 1225,
+                "id": 630776248,
+                "quantity": 1
+            }
+        ],
+        "customerName": "Tester_01",
+        "created": "2025-08-25T19:11:51.084Z",
+        "comment": "this is my comment"
+    }
+]
+Request method:	GET
+Request URI:	https://simple-grocery-store-api.click/orders/-Zba5JxOe0J82GxfuHLBb
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	orderId=-Zba5JxOe0J82GxfuHLBb
+Headers:		Authorization=1955931a765f3997e7936a77c064dfd50cb3e1ec9016efb01ef2d608e5950505
+				Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+HTTP/1.1 200 OK
+Content-Type: application/json
+Content-Length: 182
+Connection: keep-alive
+Date: Mon, 25 Aug 2025 19:11:51 GMT
+X-Amzn-Trace-Id: Root=1-68acb577-5d2c826a3aa0577c18de26e3;Parent=35c016fb1cf1c74c;Sampled=0;Lineage=1:9dbbed17:0
+x-amzn-RequestId: ec2218a9-cb22-4b74-b47d-89fc620ce387
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Headers: Content-Type,X-Amz-Date,Authorization,X-Api-Key
+x-amz-apigw-id: P4FKvHSdIAMEYlg=
+Access-Control-Allow-Methods: GET,POST,PUT,PATCH,DELETE,OPTIONS
+X-Cache: Miss from cloudfront
+Via: 1.1 89afb0a880dd386622743e7271814ac6.cloudfront.net (CloudFront)
+X-Amz-Cf-Pop: CAI50-P2
+X-Amz-Cf-Id: xYdhw7jT56S_I9ZmdJqIRyAsTjNiN9FuVmgSZORsMG3sm34mkERtLQ==
+
+{
+    "id": "-Zba5JxOe0J82GxfuHLBb",
+    "items": [
+        {
+            "productId": 1225,
+            "id": 630776248,
+            "quantity": 1
+        }
+    ],
+    "customerName": "Tester_01",
+    "created": "2025-08-25T19:11:51.084Z",
+    "comment": "this is my comment"
+}
+Request method:	PATCH
+Request URI:	https://simple-grocery-store-api.click/orders/-Zba5JxOe0J82GxfuHLBb
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	orderId=-Zba5JxOe0J82GxfuHLBb
+Headers:		Authorization=1955931a765f3997e7936a77c064dfd50cb3e1ec9016efb01ef2d608e5950505
+				Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+HTTP/1.1 204 No Content
+Content-Type: application/json
+Content-Length: 0
+Connection: keep-alive
+Date: Mon, 25 Aug 2025 19:11:51 GMT
+X-Amzn-Trace-Id: Root=1-68acb577-6305edc06ee8b8c640ddea33;Parent=4563b6f7ee9c6ae6;Sampled=0;Lineage=1:9dbbed17:0
+x-amzn-RequestId: ae61f9d9-c2fc-449f-8efe-49a3fcbcc163
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Headers: Content-Type,X-Amz-Date,Authorization,X-Api-Key
+x-amz-apigw-id: P4FKzECNoAMEv5A=
+Access-Control-Allow-Methods: GET,POST,PUT,PATCH,DELETE,OPTIONS
+X-Cache: Miss from cloudfront
+Via: 1.1 fd852dd581b9a29974139935e4f918b4.cloudfront.net (CloudFront)
+X-Amz-Cf-Pop: CAI50-P2
+X-Amz-Cf-Id: ezm_YclAZDbe0Q8AYZFtd710PhGv5DlevGrLeSA1owgzNHR7lLUvIA==
+Request method:	DELETE
+Request URI:	https://simple-grocery-store-api.click/orders/-Zba5JxOe0J82GxfuHLBb
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	orderId=-Zba5JxOe0J82GxfuHLBb
+Headers:		Authorization=1955931a765f3997e7936a77c064dfd50cb3e1ec9016efb01ef2d608e5950505
+				Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+HTTP/1.1 204 No Content
+Content-Type: application/json
+Content-Length: 0
+Connection: keep-alive
+Date: Mon, 25 Aug 2025 19:11:52 GMT
+X-Amzn-Trace-Id: Root=1-68acb578-2552a5b444c20e4715aa4864;Parent=307e50510943604e;Sampled=0;Lineage=1:9dbbed17:0
+x-amzn-RequestId: 3851c43f-66b4-4967-8dbd-a261fc9af73d
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Headers: Content-Type,X-Amz-Date,Authorization,X-Api-Key
+x-amz-apigw-id: P4FK3F7yIAMEC7w=
+Access-Control-Allow-Methods: GET,POST,PUT,PATCH,DELETE,OPTIONS
+X-Cache: Miss from cloudfront
+Via: 1.1 89afb0a880dd386622743e7271814ac6.cloudfront.net (CloudFront)
+X-Amz-Cf-Pop: CAI50-P2
+X-Amz-Cf-Id: fv-wQgSZ-0WcYu6GB-2B7IRbXXQvjrXgdQYSs2tLqjoRnKkkQTXlWQ==
+Request method:	GET
+Request URI:	https://simple-grocery-store-api.click/products
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+HTTP/1.1 200 OK
+Content-Type: application/json
+Content-Length: 1725
+Connection: keep-alive
+Date: Mon, 25 Aug 2025 19:11:52 GMT
+X-Amzn-Trace-Id: Root=1-68acb578-3631eead727faa2b7492c8e0;Parent=5c5e67e6d6378043;Sampled=0;Lineage=1:9dbbed17:0
+x-amzn-RequestId: 9a5b9808-0c40-4d10-8060-1dbef6d4549a
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Headers: Content-Type,X-Amz-Date,Authorization,X-Api-Key
+x-amz-apigw-id: P4FK9G-gIAMEX1Q=
+Access-Control-Allow-Methods: GET,POST,PUT,PATCH,DELETE,OPTIONS
+X-Cache: Miss from cloudfront
+Via: 1.1 a5d010d9872e8b679aad62dc915e145c.cloudfront.net (CloudFront)
+X-Amz-Cf-Pop: CAI50-P2
+X-Amz-Cf-Id: uK5SdlZ6-tn4G8qNkGG-8cN3qoOoGFlFO2ZcZE8eEDwMumym74yxkg==
+
+[
+    {
+        "id": 1225,
+        "category": "fresh-produce",
+        "name": "1/2 in. Brushless Hammer Drill",
+        "inStock": true
+    },
+    {
+        "id": 1709,
+        "category": "meat-seafood",
+        "name": "Beef Choice Angus Ribeye Steak",
+        "inStock": true
+    },
+    {
+        "id": 1710,
+        "category": "meat-seafood",
+        "name": "Angus Steak Burgers",
+        "inStock": true
+    },
+    {
+        "id": 2177,
+        "category": "meat-seafood",
+        "name": "Cosco Three Step Steel Platform",
+        "inStock": true
+    },
+    {
+        "id": 2585,
+        "category": "fresh-produce",
+        "name": "Green Cabbage Organic",
+        "inStock": true
+    },
+    {
+        "id": 3486,
+        "category": "bread-bakery",
+        "name": "French Bread",
+        "inStock": true
+    },
+    {
+        "id": 3674,
+        "category": "fresh-produce",
+        "name": "20V Max Cordless Drill Combo Kit",
+        "inStock": true
+    },
+    {
+        "id": 4641,
+        "category": "coffee",
+        "name": "Don Francisco Colombia Supremo Medium Roast",
+        "inStock": true
+    },
+    {
+        "id": 4643,
+        "category": "coffee",
+        "name": "Starbucks Coffee Variety Pack, 100% Arabica",
+        "inStock": true
+    },
+    {
+        "id": 4646,
+        "category": "coffee",
+        "name": "Ethical Bean Medium Dark Roast, Espresso",
+        "inStock": true
+    },
+    {
+        "id": 4875,
+        "category": "bread-bakery",
+        "name": "2800 Watt Inverter Generator",
+        "inStock": true
+    },
+    {
+        "id": 5477,
+        "category": "dairy",
+        "name": "Cream Cheese",
+        "inStock": true
+    },
+    {
+        "id": 5478,
+        "category": "dairy",
+        "name": "Low Fat Vanilla Yogurt",
+        "inStock": true
+    },
+    {
+        "id": 5499,
+        "category": "bread-bakery",
+        "name": "Sourdough Bread",
+        "inStock": true
+    },
+    {
+        "id": 5774,
+        "category": "candy",
+        "name": "HERSHEY'S, Milk Chocolate Almond",
+        "inStock": true
+    },
+    {
+        "id": 5851,
+        "category": "fresh-produce",
+        "name": "Cucumber Organic",
+        "inStock": false
+    },
+    {
+        "id": 6483,
+        "category": "candy",
+        "name": "Cadbury Milk Chocolate",
+        "inStock": true
+    },
+    {
+        "id": 6543,
+        "category": "bread-bakery",
+        "name": "Flour Tortillas",
+        "inStock": false
+    },
+    {
+        "id": 7395,
+        "category": "meat-seafood",
+        "name": "Boneless Skinless Chicken Breasts",
+        "inStock": true
+    },
+    {
+        "id": 8554,
+        "category": "candy",
+        "name": "Kinder Joy Eggs",
+        "inStock": true
+    }
+]
+Request method:	GET
+Request URI:	https://simple-grocery-store-api.click/products/1225
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	productId=1225
+Headers:		Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+HTTP/1.1 200 OK
+Content-Type: application/json
+Content-Length: 149
+Connection: keep-alive
+Date: Mon, 25 Aug 2025 19:11:55 GMT
+X-Amzn-Trace-Id: Root=1-68acb57b-6cdfb021183e6ae51db6c3c9;Parent=42ed34a51fd3142a;Sampled=0;Lineage=1:9dbbed17:0
+x-amzn-RequestId: 9f618de0-ce04-4d4f-ba1b-1efb060efa88
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Headers: Content-Type,X-Amz-Date,Authorization,X-Api-Key
+x-amz-apigw-id: P4FLUF7XIAMEXsQ=
+Access-Control-Allow-Methods: GET,POST,PUT,PATCH,DELETE,OPTIONS
+X-Cache: Miss from cloudfront
+Via: 1.1 a3e0bfb74236854f64de264d137954e0.cloudfront.net (CloudFront)
+X-Amz-Cf-Pop: CAI50-P2
+X-Amz-Cf-Id: QsQYDafpqN0fQN0nFFQBJsL9JQSESetIXZ_gEFW9FCxou616v1ElFQ==
+
+{
+    "id": 1225,
+    "category": "fresh-produce",
+    "name": "1/2 in. Brushless Hammer Drill",
+    "manufacturer": "Bosch",
+    "price": 12.98,
+    "current-stock": 12,
+    "inStock": true
+}
+Request method:	GET
+Request URI:	https://simple-grocery-store-api.click/products/1225
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	productId=1225
+Headers:		Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+HTTP/1.1 200 OK
+Content-Type: application/json
+Content-Length: 149
+Connection: keep-alive
+Date: Mon, 25 Aug 2025 19:11:55 GMT
+X-Amzn-Trace-Id: Root=1-68acb57b-38fd84ff3f91a0ef4868c9db;Parent=24dc3bd54f4abf61;Sampled=0;Lineage=1:9dbbed17:0
+x-amzn-RequestId: 7f91bf7b-ada2-47f0-8698-2bb86c5151d1
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Headers: Content-Type,X-Amz-Date,Authorization,X-Api-Key
+x-amz-apigw-id: P4FLaGM7oAMEg_g=
+Access-Control-Allow-Methods: GET,POST,PUT,PATCH,DELETE,OPTIONS
+X-Cache: Miss from cloudfront
+Via: 1.1 da646e09b5d28a5db61592081e010800.cloudfront.net (CloudFront)
+X-Amz-Cf-Pop: CAI50-P2
+X-Amz-Cf-Id: p9GuwjWPFkUJh4cItIfgJiMhemDIXknPFRhtAx1kogyPTUHV_kM3Ew==
+
+{
+    "id": 1225,
+    "category": "fresh-produce",
+    "name": "1/2 in. Brushless Hammer Drill",
+    "manufacturer": "Bosch",
+    "price": 12.98,
+    "current-stock": 12,
+    "inStock": true
+}
